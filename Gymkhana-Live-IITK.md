@@ -1,6 +1,6 @@
 #Welcome to the gymkhanalive wiki!
 ##Aim of the project is to create a **News** web application for the Students Gymkhana of IIT Kanpur.
-*The web app is able to run on mobile devices like an app would. The
+* The web app is able to run on mobile devices like an app would. The
 interface is similar to that of Quora / Twitter/Play newstand.
 *The website displays the latest news and upcoming and on-
 going events and highlights in the form of posts which can be expanded to view additional information. 
