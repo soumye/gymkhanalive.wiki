@@ -5,4 +5,4 @@
 * Virtualenv will isolate your Python/Django setup on a per-project basis. This means that any changes you make to one website won't affect any others you're also developing. Neat, right?
 * All you need to do is find a directory in which you want to create the virtualenv; your home directory, for example. 
 * Open the terminal and cd to the directory in which you want to install virtual env
-* Then write (`$ python3 -m venv myvenv`)
+* Then write `$ python3 -m venv myvenv`
