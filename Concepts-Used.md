@@ -6,5 +6,6 @@
 * Basics of Linux Command Line
 * Python 
 * Django
+* CrispyForms
 * Mysql
 * Jquery
