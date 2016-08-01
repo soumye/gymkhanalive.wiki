@@ -8,8 +8,8 @@ Then run `pip install django~=1.9.0` (note that we use a tilde followed by an eq
 
 * command-line
 
-`(myvenv) ~$ pip install django~=1.9.0
-Downloading/unpacking django==1.9
-Installing collected packages: django
-Successfully installed django
-Cleaning up...`
+`(myvenv) ~$ pip install django~=1.9.0`
+* Downloading/unpacking django==1.9
+* Installing collected packages: django
+* Successfully installed django
+* Cleaning up...`
