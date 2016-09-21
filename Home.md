@@ -1,4 +1,4 @@
-# **Welcome to the gymkhanalive wiki!**
+# **Welcome to the Gymkhana Live wiki!**
 
 ##This project is a **News** web application for the Students Gymkhana of IIT Kanpur.
 * The web app is able to run on mobile devices like an app would. The
